@@ -1,28 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <NotepadPlus>
     <AutoComplete language="ABAP SAP Light">
-        <Environment ignoreCase="yes" startFunc="(" stopFunc=")" additionalWordChar="-%" />
-        <KeyWord name="%action" />
-        <KeyWord name="%assoc" />
-        <KeyWord name="%cid" />
-        <KeyWord name="%cid_ref" />
-        <KeyWord name="%control" />
-        <KeyWord name="%create" />
-        <KeyWord name="%data" />
-        <KeyWord name="%delete" />
-        <KeyWord name="%element" />
-        <KeyWord name="%fail" />
-        <KeyWord name="%is_draft" />
-        <KeyWord name="%key" />
-        <KeyWord name="%msg" />
-        <KeyWord name="%param" />
-        <KeyWord name="%path" />
-        <KeyWord name="%pid" />
-        <KeyWord name="%pky" />
-        <KeyWord name="%state_area" />
-        <KeyWord name="%target" />
-        <KeyWord name="%tky" />
-        <KeyWord name="%update" />
+        <Environment ignoreCase="yes" startFunc="(" stopFunc=")" additionalWordChar="-" />
         <KeyWord name="ABAP_BOOL" />
         <KeyWord name="ABAP_BOOLEAN" />
         <KeyWord name="ABAP_FALSE" />
@@ -61,6 +40,7 @@
         <KeyWord name="ASSIGN" />
         <KeyWord name="ASSIGNED" />
         <KeyWord name="ASSIGNING" />
+        <KeyWord name="assoc" />
         <KeyWord name="ASSOCIATION" />
         <KeyWord name="AT" />
         <KeyWord name="ATAN" />
@@ -111,6 +91,7 @@
         <KeyWord name="CHECK" />
         <KeyWord name="CHECKBOX" />
         <KeyWord name="CID" />
+        <KeyWord name="cid_ref" />
         <KeyWord name="CLASS" />
         <KeyWord name="CLASS-BASED" />
         <KeyWord name="CLASS-DATA" />
@@ -230,6 +211,7 @@
         <KeyWord name="EDIT" />
         <KeyWord name="EDITOR-CALL" />
         <KeyWord name="EFFECTS" />
+        <KeyWord name="element" />
         <KeyWord name="ELSE" />
         <KeyWord name="ELSEIF" />
         <KeyWord name="EML" />
@@ -296,6 +278,7 @@
         <KeyWord name="EXTEND" />
         <KeyWord name="EXTENDED" />
         <KeyWord name="EXTRACT" />
+        <KeyWord name="fail" />
         <KeyWord name="FAILED" />
         <KeyWord name="FEATURES" />
         <KeyWord name="FETCH" />
@@ -396,6 +379,7 @@
         <KeyWord name="INVERTED-DATE" />
         <KeyWord name="IPOW" />
         <KeyWord name="IS" />
+        <KeyWord name="is_draft" />
         <KeyWord name="ITAB" />
         <KeyWord name="JOIN" />
         <KeyWord name="KEEPING" />
@@ -471,6 +455,7 @@
         <KeyWord name="MODULES" />
         <KeyWord name="MOVE" />
         <KeyWord name="MOVE-CORRESPONDING" />
+        <KeyWord name="msg" />
         <KeyWord name="MULTIPLY" />
         <KeyWord name="MULTIPLY-CORRESPONDING" />
         <KeyWord name="NA" />
@@ -528,16 +513,20 @@
         <KeyWord name="PAGELAST" />
         <KeyWord name="PAGEOF" />
         <KeyWord name="PAGES" />
+        <KeyWord name="param" />
         <KeyWord name="PARAMETER" />
         <KeyWord name="PARAMETER-TABLE" />
         <KeyWord name="PARAMETERS" />
         <KeyWord name="PART" />
         <KeyWord name="PARTITION" />
+        <KeyWord name="path" />
         <KeyWord name="PERFORM" />
         <KeyWord name="PERFORMING" />
         <KeyWord name="PERMISSIONS" />
         <KeyWord name="PF-STATUS" />
         <KeyWord name="PFN" />
+        <KeyWord name="pid" />
+        <KeyWord name="pky" />
         <KeyWord name="PLACES" />
         <KeyWord name="POOL" />
         <KeyWord name="POSITION" />
@@ -672,6 +661,7 @@
         <KeyWord name="START" />
         <KeyWord name="START-OF-SELECTION" />
         <KeyWord name="STARTING" />
+        <KeyWord name="state_area" />
         <KeyWord name="STATICS" />
         <KeyWord name="STEP-LOOP" />
         <KeyWord name="STOP" />
@@ -737,6 +727,7 @@
         <KeyWord name="TABLEVIEW" />
         <KeyWord name="TAN" />
         <KeyWord name="TANH" />
+        <KeyWord name="target" />
         <KeyWord name="TASK" />
         <KeyWord name="TEST-INJECTION" />
         <KeyWord name="TEST-SEAM" />
@@ -753,6 +744,7 @@
         <KeyWord name="TIMS_IS_VALID" />
         <KeyWord name="TITLE" />
         <KeyWord name="TITLEBAR" />
+        <KeyWord name="tky" />
         <KeyWord name="TO" />
         <KeyWord name="TOP-OF-PAGE" />
         <KeyWord name="TOPIC" />
